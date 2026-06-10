@@ -1,0 +1,14 @@
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: var(--bg-tertiary);
+    transform: rotate(20deg) scale(1.1);
+  }
+}

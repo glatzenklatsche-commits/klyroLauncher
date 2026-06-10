@@ -1,0 +1,13 @@
+node_modules/
+.yarn/
+*.lock
+out/
+dist/
+build/
+.env
+.env.local
+.DS_Store
+*.log
+.vscode/
+.idea/
+Thumbs.db

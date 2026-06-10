@@ -1,0 +1,29 @@
+.dashboard {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  .dashboard-main {
+    flex: 1;
+    overflow-y: auto;
+    padding: 30px;
+
+    .dashboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+
+      h1 {
+        font-size: 32px;
+        font-weight: 700;
+      }
+
+      .dashboard-actions {
+        display: flex;
+        gap: 12px;
+      }
+    }
+  }
+}

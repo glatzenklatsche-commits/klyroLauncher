@@ -1,13 +1,21 @@
 import { resolve } from 'path'
-import { defineConfig, externalsPlugin } from 'electron-vite'
+import { defineConfig } from 'electron-vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   main: {
-    plugins: [externalsPlugin()]
+    build: {
+      rollupOptions: {
+        external: ['electron']
+      }
+    }
   },
   preload: {
-    plugins: [externalsPlugin()]
+    build: {
+      rollupOptions: {
+        external: ['electron']
+      }
+    }
   },
   renderer: {
     resolve: {
